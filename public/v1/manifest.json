@@ -1,7 +1,7 @@
 {
   "wire": "spatial-geometry-proof-wire",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T14:56:37.901646+00:00",
+  "generated_at": "2026-12-25T14:55:07.396270+00:00",
   "source_cursor": "shapely-geos-wgs84-engine",
   "freshness_slo_seconds": 86400,
   "artifacts": [
