@@ -2,5 +2,5 @@
   "generator": "spatial-geometry-proof-wire",
   "engine": "GEOS / Shapely / PyProj / H3",
   "ellipsoid": "WGS84",
-  "generated_at_utc": "2026-12-27T14:41:29.968068+00:00"
+  "generated_at_utc": "2026-12-28T17:57:11.603859+00:00"
 }
